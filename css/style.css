@@ -3,17 +3,23 @@
 :root {                                                         /* :root = die ganze Seite, hier stehen die Standardwerte */
     --backround-color: #E8B8C0;                                 /* Hintergrundfarbe im Light-Mode */
     --text-color: #520415;                                      /* Schriftfarbe im Light-Mode */
+    --header-background: #E8B8C0;                                /* Farbe des Headers */
+    --header-text: #520415;                                     /* Schriftfarbe im Header */
     --font-family-primary: "Archivo Black", sans-serif;         /* Titelschrift, Ersatz: Standard-Schrift ohne Serifen */
     --font-family-alternative: "Archivo", sans-serif;           /* Textschrift, Ersatz: Standard-Schrift ohne Serifen */
-
+    --footer-background: #E8B8C;                                 /* Hintergrundfarbe Footer */
+    --footer-text: #520415                                      /* Schriftfarbe Footer */
 }
 
 
 [data-theme="dark"] {                                           /* Gilt nur, wenn im html-Tag data-theme="dark" steht */
     --backround-color: #520415;                                 /* Im Dark-Mode ist der Hintergrund dunkelrot */
     --text-color: #E8B8C0;                                      /* Im Dark-Mode ist die Schrift hellrosa */
+    --header-background: #E8B8C0;                               /* Im Dark-Mode ist der Header Hintergrund hellrosa*/
+    --header-text: #520415;                                     /* Im Dark-Mode ist die Header Schriftfarbe hellrosa*/
+    --footer-background: #E8B8C0;                               /* Im Dark-Mode ist der Footer rosa */
+    --footer-text: #520415;                                     /* Im Dark-Mode ist die Schrift im Footer dunkelrot */
 }                                                               /* Ende Dark-Mode */
-
 
 
 
@@ -24,7 +30,6 @@ body{                                                           /* body = alles,
     font-family: var(--font-family-alternative);                /* Normaler Text in Archivo */
 }
 
-
 h1, h2, h3 {                                                    /* Alle Titel (Komma = "und") */
     font-family: var(--font-family-primary);                    /* Titel in Archivo Black */
 }
@@ -32,28 +37,55 @@ h1, h2, h3 {                                                    /* Alle Titel (K
 
 
 /* Header und Navigation */
-header{                                                         /* Der Kopfbereich der Seite */
-    padding: 40px 30px                                          /* Abstand innen: 40px oben und unten, 30px links und rechts */
+header {                                        /* Der Kopfbereich der Seite */
+    display: flex;                              /* Logo, Menü und Knopf stehen nebeneinander */
+    align-items: center;                        /* Alle stehen senkrecht in der Mitte */
+    gap: 60px;                                  /* Abstand zwischen Logo, Menü und Knopf */
+    padding: 15px 60px;                         /* Abstand innen: 15px oben und unten, 60px links und rechts */
+    background-color: var(--header-background); /* Hintergrundfarbe aus der Variable (rosa) */
+}                                               /* Ende header */
+.logo img {                                     /* Nur das Logo, weil der Link class="logo" hat */
+    height: 100px;                               /* Das Logo wird 70px hoch */
+    width: auto;                                /* Die Breite passt sich an, damit es nicht verzerrt wird */
+    display: block;                             /* Entfernt den kleinen Leerraum unter Bildern */
+    margin: -30px 0;                            /* Minus 15px oben und unten: gleicht den leeren Bildrand aus, der Balken wird dünner */
 }
 
-nav ul{                                                         /* Die Liste im Menü */
-    list-style: none;                                           /* Entfernt die Aufzählungspunkte */
-    display: flex;                                              /* Flexbox: Menüpunkte stehen nebeneinander statt untereinander */
-    justify-content: flex-end;                                  /* Schiebt das Menü nach rechts, wie im Figma */
-    gap: 90px;                                                  /* Abstand zwischen den Menüpunkten */
+nav {                                           /* Die Navigation als Ganzes */
+    margin-left: 0px;                           /* Kein zusätzlicher Abstand links: das Menü steht direkt neben dem Logo*/
 }
 
-nav a{                                                          /* Die Links im Menü */
-    color:var(--text-color);                                    /* Linkfarbe wie die Schriftfarbe, statt Standard-Blau */
-    text-decoration: none;                                      /* Entfernt die Unterstreichung */
-    font-weight: 600;                                           /* Halbfett (nimmt die Datei Archivo-SemiBold) */
-    font-size: 16px;                                            /* Schriftgrösse auf 16px */
-}
 
-nav a:hover{                                                    /* Wenn die Maus über einem Link ist */
-    text-decoration: underline;                                 /* Unterstreichung erscheint */
-    text-underline-offset: 6px;                                 /* Abstand zwischen Text und Linie */
-}
+nav ul {                                        /* Die Liste im Menü */
+    list-style: none;                           /* Entfernt die Aufzählungspunkte */
+    display: flex;                              /* Menüpunkte stehen nebeneinander */
+    gap: 50px;                                  /* Abstand zwischen den Menüpunkten */
+}                                               /* Ende nav ul */
+
+nav a {                                         /* Die Links im Menü */
+    color: var(--header-text);                  /* Linkfarbe aus der Variable (dunkelrot) */
+    text-decoration: none;                      /* Entfernt die Unterstreichung */
+    font-weight: 600;                           /* Halbfett */
+    font-size: 16px;                            /* Schriftgrösse */
+}                                               /* Ende nav a */
+
+nav a:hover {                                   /* Wenn die Maus über einem Link ist */
+    text-decoration: underline;                 /* Unterstreichung erscheint */
+    text-underline-offset: 6px;                 /* Abstand zwischen Text und Linie */
+}                                               /* Ende Hover */
+
+.theme-toggle {                                 /* Der Hell/Dunkel-Knopf */
+    margin-left: auto;                          /* Schiebt den Knopf ganz nach rechts */
+    background: none;                           /* Entfernt den grauen Hintergrund */
+    border: none;                               /* Entfernt den Rahmen */
+    cursor: pointer;                            /* Der Mauszeiger wird zur Hand */
+}                                               /* Ende .theme-toggle */
+
+.theme-toggle img {                             /* Das Icon im Knopf */
+    width: 40px;                                /* Breite des Icons */
+    height: auto;                               /* Höhe des Icons */
+    display: block;                             /* Entfernt den kleinen Leerraum unter Bildern */
+}                                               /* Ende Icon */
 
 
 
@@ -70,6 +102,7 @@ header {                                                        /* Der Kopfberei
     justify-content: space-between;                             /* Logo ganz nach links, Menü ganz nach rechts */
     align-items: center;                                        /* Beide stehen auf der gleichen Höhe, senkrecht zentriert */
     padding: 40px 30px;                                         /* Abstand innen: 40px oben und unten, 30px links und rechts */
+    background-color: var(--header-background);                  /* Hintergrundfarbe Header */
 }
 
 
@@ -81,12 +114,12 @@ header {                                                        /* Der Kopfberei
 }
 
 .hero h1{                                                       /* Der Titel im Hero */
-    font-size: 5rem;                                            /* Sehr grosse Schrift */
+    font-size: 6rem;                                            /* Sehr grosse Schrift */
     text-transform: uppercase;                                  /* Zeigt den Text in Grossbuchstaben an */
     line-height: 1;                                             /* Zeilenabstand enger */
     text-align: left;                                           /* Beide Zeilen beginnen links, wie im Figma */
     width: fit-content;                                         /* Der Titel ist nur so breit wie der Text selbst */
-    margin: 0 auto -170px;                                      /* Oben 0, links und rechts auto = Block mittig, unten -170px = Bild rutscht weiter nach oben */
+    margin: 100px auto -170px;                                      /* Oben 0, links und rechts auto = Block mittig, unten -170px = Bild rutscht weiter nach oben */
     transform: translateX(-60px);                               /* Schiebt den Titel 60px nach links */
     position: relative;                                         /* Nötig, damit z-index funktioniert */
     z-index: 1;                                                 /* Der Titel liegt vor dem Bild */
@@ -100,11 +133,13 @@ header {                                                        /* Der Kopfberei
 
 .hero p{                                                         /* Der Satz unter dem Bild */
     font-size: 1.5rem;                                           /* Etwas grössere Schrift */
-    max-width: 600;                                              /* Halbfett */
+    max-width: 500px;                                            /* Halbfett */
+    margin:auto;
     margin-top: 30px;                                            /* Abstand nach oben zum Bild */
+    font-family: var(--font-family-alternative), serif;
 }
 
-/* ===== BLÜTENZWEIGE IM HERO ===== */
+/* BLÜTENZWEIGE IM HERO */
 .hero .blueten {                                                /* Beide Blütenzweige */
     position: absolute;                                         /* Frei platziert, ohne im Textfluss Platz zu brauchen */
     width: 250px;                                               /* Breite der Zweige */
@@ -156,7 +191,34 @@ header {                                                        /* Der Kopfberei
 }
 
 
+/*FOOTER Block*/
+footer {                                        /* Der Fussbereich der Seite */
+    display: flex;                              /* Die drei Spalten stehen nebeneinander */
+    justify-content: space-between;             /* Verteilt die Spalten: erste links, letzte rechts, die mittlere dazwischen */
+    align-items: flex-start;                    /* Alle Spalten beginnen oben auf derselben Höhe */
+    padding: 40px 60px;                         /* Abstand innen: 40px oben und unten, 60px links und rechts */
+    background-color: var(--footer-background); /* Hintergrundfarbe aus der Variable (rosa) */
+    color: var(--footer-text);                  /* Schriftfarbe aus der Variable (dunkelrot) */
+    font-size: 16px;                            /* Schriftgrösse im Footer */
+    line-height: 1.5;                           /* Zeilenabstand, damit der Text gut lesbar ist */
+}                                               /* Ende footer */
 
+footer address {                                /* Die Kontaktdaten (Spalte 1) */
+    font-style: normal;                         /* address ist standardmässig kursiv, das schalten wir aus */
+}                                               /* Ende footer address */
+
+footer a {                                      /* Alle Links im Footer */
+    color: var(--footer-text);                  /* Linkfarbe wie die Schriftfarbe, statt Standard-Blau */
+    text-decoration: none;                      /* Entfernt die Unterstreichung */
+}                                               /* Ende footer a */
+
+footer a:hover {                                /* Wenn die Maus über einem Link im Footer ist */
+    text-decoration: underline;                 /* Unterstreichung erscheint */
+}                                               /* Ende Hover */
+
+footer div a {                                  /* Nur der Impressum-Link (er steht in der Schachtel div) */
+    font-weight: 600;                           /* Halbfett, wie im Figma */
+}                                               /* Ende Impressum-Link */
 
 
 
