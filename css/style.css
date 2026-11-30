@@ -1,5 +1,3 @@
-v
-
 :root {                                                         /* :root = die ganze Seite, hier stehen die Standardwerte */
     --backround-color: #E8B8C0;                                 /* Hintergrundfarbe im Light-Mode */
     --text-color: #520415;                                      /* Schriftfarbe im Light-Mode */
@@ -7,8 +5,8 @@ v
     --header-text: #520415;                                     /* Schriftfarbe im Header */
     --font-family-primary: "Archivo Black", sans-serif;         /* Titelschrift, Ersatz: Standard-Schrift ohne Serifen */
     --font-family-alternative: "Archivo", sans-serif;           /* Textschrift, Ersatz: Standard-Schrift ohne Serifen */
-    --footer-background: #E8B8C;                                 /* Hintergrundfarbe Footer */
-    --footer-text: #520415                                      /* Schriftfarbe Footer */
+    --footer-background: #E8B8C0;                                 /* Hintergrundfarbe Footer */
+    --footer-text: #520415;                                      /* Schriftfarbe Footer */
 }
 
 
@@ -251,11 +249,85 @@ footer div a {                                  /* Nur der Impressum-Link (er st
 
 
 
-/*03-DIE KIRSCHE*/
+/*03-DIE KIRSCHE (Die Entstehung)*/
+.entstehung {                                   /* Der ganze Bereich der Seite (class="entstehung") */
+    padding: 60px;                              /* Abstand innen: 60px rundherum */
+    min-height: 110vh;
+}                                               /* Ende .entstehung */
 
+.entstehung h1 {                                /* Der Haupttitel in diesem Bereich */
+    font-size: 3rem;                            /* Grosse Schrift */
+    text-transform: uppercase;                  /* Zeigt den Text in Grossbuchstaben an */
+    line-height: 1.1;                           /* Zeilenabstand enger */
+    margin-bottom: 40px;                        /* Abstand zwischen Titel und Baum-Bereich */
+}                                               /* Ende .entstehung h1 */
 
+.baum-bereich {                                 /* Schachtel mit linker Spalte, Baum und rechter Spalte */
+    display: flex;                              /* Die drei Teile stehen nebeneinander */
+    justify-content: space-between;             /* Verteilt sie: links, Mitte, rechts */
+    gap: 30px;                                  /* Mindestabstand zwischen den Teilen */
+    position: relative;                         /* Der Baum-Bereich wird zum Bezugspunkt für die Pfeile, die sich daran ausrichten */
+}                                               /* Ende .baum bereich */
 
+.spalte {                                       /* Beide Spalten (links und rechts) */
+    width: 25%;                                 /* Jede Spalte ist ein Viertel der Breite */
+    display: flex;                              /* Die Phasen in der Spalte ordnen wir selbst an */
+    flex-direction: column;                     /* Phasen stehen untereinander */
+    justify-content: space-between;             /* Die erste Phase oben, die zweite unten */
+}                                               /* Ende .spalte */
 
+.baum {                                         /* Das Baumbild in der Mitte */
+    width: 45%;                                 /* Fast die Hälfte der Breite */
+    height: auto;                               /* Höhe passt sich an, das Bild wird nicht verzerrt */
+    align-self: center;                         /* Der Baum steht senkrecht in der Mitte */
+}                                               /* Ende .baum */
 
+.phase .nummer {                                /* Die Nummer in jeder Phase (class="nummer" im HTML) */
+    font-family: var(--font-family-primary);    /* Nummer in der Titelschrift Archivo Black */
+    font-size: 2rem;                            /* Grosse Schrift */
+    line-height: 1;                             /* Zeilenabstand eng, damit die Nummer nah am Titel steht */
+    margin-bottom: 5px;                         /* Kleiner Abstand zum Titel darunter */
+}                                               /* Ende .phase .nummer */
 
+/*03:Titel und Texte der Phasen*/
+.phase h2 {                                     /* Der Titel jeder Phase */
+    font-size: 1.8rem;                          /* Grösse des Titels */
+    line-height: 1.1;                           /* Zeilenabstand eng */
+    margin-bottom: 15px;                        /* Abstand zur Beschreibung darunter */
+}                                               /* Ende .phase h2 */
+
+.phase p:last-child {                           /* Die Beschreibung: der letzte Absatz in der Phase */
+    font-size: 1rem;                            /* Normale Schriftgrösse */
+    line-height: 1.4;                           /* Zeilenabstand, damit der Text gut lesbar ist */
+}                                               /* Ende Beschreibung */
+
+/*03: Pfeile */
+
+.pfeil {                                        /* Alle vier Pfeile (class="pfeil" im HTML) */
+    position: absolute;                         /* Frei platziert, ohne im Layout Platz zu brauchen */
+    width: 120px;                               /* Breite der Pfeile */
+    height: auto;                               /* Höhe passt sich an, der Pfeil wird nicht verzerrt */
+}                                               /* Ende .pfeil */
+
+.pfeil-1 {                                      /* Pfeil bei Phase 1 (oben links) */
+    top: 25;                                     /* Ganz oben im Baum-Bereich */
+    left: 15%;                                  /* 20% von links, rechts neben dem Titel der ersten Phase */
+}                                               /* Ende .pfeil-1 */
+
+.pfeil-2 {                                      /* Pfeil bei Phase 2 (unten links) */
+    bottom: 22%;                                /* 22% vom unteren Rand des Baum-Bereichs, über dem Titel der Befruchtung */
+    left: 16%;                                  /* 12% von links, rechts neben der Nummer 02 */
+    transform: scaleY(-1);                      /* Spiegelt den Pfeil senkrecht: er zeigt jetzt nach rechts oben statt nach rechts unten */
+}                                               /* Ende .pfeil-2 */
+.pfeil-3 {                                      /* Pfeil bei Phase 3 (oben rechts) */
+    top: 0;                                     /* Ganz oben im Baum-Bereich */
+    right: 28%;                                 /* 22% vom rechten Rand, links neben dem Titel der Fruchtbildung */
+    transform: scaleX(-1);                      /* Spiegelt den Pfeil waagrecht: er zeigt jetzt nach links unten statt nach rechts unten */
+}                                               /* Ende .pfeil-3 */
+
+.pfeil-4 {                                      /* Pfeil bei Phase 4 (unten rechts) */
+    bottom: 22%;                                /* 22% vom unteren Rand des Baum-Bereichs */
+    right: 25%;                                 /* 22% vom rechten Rand, links neben*/
+    transform: scale(-1, -1);                   /* Spiegelt waagrecht und senkrecht: der Pfeil zeigt nach links oben */
+}                                               /* Ende .pfeil-4 */
 

@@ -38,25 +38,62 @@
 
 <!--MAIN Hauptteil: Die Kirsche. -->
 <main>
+    <!--Titel und Baumbild -->
     <section class="entstehung">                                         <!-- Bereich Entstehung, class="entstehung" ist der Name fürs CSS -->
         <h1>Die Entstehung<br>der Kirsche</h1>                           <!-- Haupttitel der Seite, br = Zeilenumbruch -->
-        <img class="baum" src="img/die-kirsche/Kirschbaum.png">          <!-- Foto der Baum -->
+        <div class="baum-bereich">
+
+            <!-- Pfeile: reine Dekoration, deshalb alt="" -->
+            <img class="pfeil pfeil-1" src="img/die-kirsche/pfeil_E5BBBF.png" alt="">
+            <img class="pfeil pfeil-2" src="img/die-kirsche/pfeil_E5BBBF.png" alt="">
+            <img class="pfeil pfeil-3" src="img/die-kirsche/pfeil_E5BBBF.png" alt="">
+            <img class="pfeil pfeil-4" src="img/die-kirsche/pfeil_E5BBBF.png" alt="">
+
+            <div class="spalte">                                        <!-- NEU: linke Spalte -->
+                <!--Die erste Phase: Die Blüte -->
+                <article class="phase">                                 <!-- NEU: Phase 1, article = ein in sich abgeschlossener Inhalt -->
+                    <p class="nummer">01</p>                            <!-- NEU: Nummer der Phase -->
+                    <h2>Die Blüte</h2>                                  <!-- NEU: Titel der Phase -->
+                    <p>Im Frühling öffnen sich die zarten Kirschblüten.</p>   <!-- NEU: Beschreibung der Phase -->
+                </article>
+
+                <!--Die zweite Phase: Die Blüte -->
+                <article class="phase">                                      <!-- Phase 2, article = ein in sich abgeschlossener Inhalt -->
+                    <p class="nummer">02</p>                                 <!-- Nummer der Phase -->
+                    <h2>Die Befruchtung</h2>                                 <!-- Titel der Phase -->
+                    <p>Bienen und andere Insekten sorgen für die Bestäubung.</p>   <!-- Beschreibung der Phase -->
+                </article>                                                   <!-- Ende Phase 2 -->
+            </div>                                                           <!--Ende der linken Spalten -->
+
+            <!--Bild vom Baum -->
+            <img class="baum" src="img/die-kirsche/Kirschbaum.png" alt="Kirschbaum in voller Blüte mit roten Früchten">    <!-- Foto vom Baum. alt ist die Abkürzung für «alternativer Text». Es ist eine Beschreibung des Bildes in Worten.-->
+
+
+            <div class="spalte">                                             <!-- Rechte Spalte mit Phase 3 und 4 -->
+                <!--Die dritte Phase: Die Fruchtbildung -->
+                <article class="phase">                                      <!-- Phase 3 -->
+                    <p class="nummer">03</p>                                 <!-- Nummer der Phase -->
+                    <h2>Die Fruchtbildung</h2>                               <!-- Titel der Phase -->
+                    <p>Aus den befruchteten Blüten entwickeln sich kleine, grüne Früchte.</p>   <!-- Beschreibung der Phase -->
+                </article>                                                   <!-- Ende Phase 3 -->
+
+                <!--Die vierte Phase: Die Reife -->
+                <article class="phase">                                      <!-- Phase 4 -->
+                    <p class="nummer">04</p>                                 <!-- Nummer der Phase -->
+                    <h2>Die Reife</h2>                                       <!-- Titel der Phase -->
+                    <p>Im Sommer reifen die Kirschen heran und bekommen ihre typische rote Farbe.</p>   <!-- Beschreibung der Phase -->
+                </article>                                                   <!-- Ende Phase 4 -->
+
+            </div>                                                           <!-- Ende der rechten Spalte -->
+
+        </div>
+
     </section>
 
+
+
+
 </main>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <!-- FOOTER gleich wie beim index.html -->
