@@ -1,4 +1,4 @@
-/* Farben und Schriften als Variablen */
+v
 
 :root {                                                         /* :root = die ganze Seite, hier stehen die Standardwerte */
     --backround-color: #E8B8C0;                                 /* Hintergrundfarbe im Light-Mode */
@@ -33,7 +33,6 @@ body{                                                           /* body = alles,
 h1, h2, h3 {                                                    /* Alle Titel (Komma = "und") */
     font-family: var(--font-family-primary);                    /* Titel in Archivo Black */
 }
-
 
 
 /* Header und Navigation */
@@ -176,7 +175,7 @@ header {                                                        /* Der Kopfberei
 /* Willkommen: Einleitungstext */
 .willkommen{                                                    /* Alles mit class="willkommen" */
     max-width: 700px;                                           /* Der Textblock wird höchstens 700px breit, damit die Zeilen nicht zu lang werden */
-    margin: 80px auto;                                          /* Abstand oben und unten 80px, links und rechts auto = der Block steht in der Mitte */
+    margin: 150px auto 300px;                                   /* Abstand oben und unten 80px, links und rechts auto = der Block steht in der Mitte */
     padding: 0 30px;                                            /* Innenabstand links und rechts 30px, damit der Text auf dem Handy nicht am Rand klebt */
 }
 
@@ -225,13 +224,34 @@ footer div a {                                  /* Nur der Impressum-Link (er st
 
 
 
+/*02-ÜBER MICH*/
+.ueber-mich {                                   /* Der ganze Bereich Über mich (class="ueber-mich" im HTML) */
+    display: flex;                              /* Bild und Text stehen nebeneinander statt untereinander */
+    align-items: center;                        /* Bild und Text stehen senkrecht in der Mitte zueinander */
+    gap: 60px;                                  /* Abstand zwischen Bild und Text */
+    padding: 60px;                              /* Abstand innen: 60px rundherum */
+    min-height: 90vh;                           /* Mindesthöhe vom Browserfenster, vh für viewport height. */
+}                                               /* Ende .ueber-mich */
+
+.portrait {                                     /* Das Portraitbild (class="portrait" im HTML) */
+    width: 400px;                               /* Breite des Bildes */
+    height: auto;                               /* Die Höhe passt sich an, damit das Bild nicht verzerrt wird */
+    border-radius: 40px;                        /* Rundet die Ecken ab, wie im Figma */
+}                                               /* Ende .portrait */
+
+.ueber-mich-text {                              /* Die Schachtel mit Titel, Text und Link */
+    max-width: 550px;                           /* Der Text wird höchstens 550px breit, damit die Zeilen nicht zu lang werden */
+}                                               /* Ende .ueber-mich-text */
+
+.ueber-mich-text p {                            /* Nur die Absätze in der Text-Schachtel, nicht der Titel oder der Link */
+    text-align: justify;                        /* Blocksatz: jede Zeile reicht von links bis rechts */
+    hyphens: auto;                              /* Der Browser trennt lange Wörter am Zeilenende, das vermeidet grosse Lücken */
+    margin-bottom: 20px;                        /* Abstand nach jedem Absatz, damit sie nicht zusammenkleben */
+}                                               /* Ende .ueber-mich-text p */
 
 
 
-
-
-
-
+/*03-DIE KIRSCHE*/
 
 
 

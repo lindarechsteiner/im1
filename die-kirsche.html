@@ -1,0 +1,78 @@
+<!DOCTYPE html>                                                             <!-- Sagt dem Browser: Das ist eine HTML5-Seite -->
+<html lang="de" data-theme="dark">                                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
+<head>                                                                      <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
+    <meta charset="UTF-8">                                                   <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
+    <title>Die Kirsche</title>                                                 <!-- Text im Browser-Tab -->
+    <link rel="stylesheet" href="css/fonts.css">                             <!-- Verbindet die Datei mit den Schriften -->
+    <link rel="stylesheet" href="css/resets.css">                            <!-- Verbindet die Datei mit dem Reset -->
+    <link rel="stylesheet" href="css/style.css">                             <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
+</head>
+
+
+<body>                                                                       <!-- Körper: alles, was man auf der Seite sieht -->
+
+
+<!--HEADER gleich wie beim index.html -->
+<header>                                                                     <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
+    <a href="index.html" class="logo">                                       <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
+        <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">   <!-- Das Logo-Bild mit Ersatztext -->
+    </a>                                                                     <!-- Ende des Logo-Links -->
+
+    <nav aria-label="Hauptnavigation">                                       <!-- Navigation, aria-label = Name für Screenreader -->
+        <ul>                                                                 <!-- Liste der Menüpunkte -->
+            <li><a href="index.html">Startseite</a></li>                     <!-- Menüpunkt 1 -->
+            <li><a href="ueber-mich.html">Über mich</a></li>                 <!-- Menüpunkt 2  -->
+            <li><a href="die-kirsche.html">Die Kirsche</a></li>              <!-- Menüpunkt 3 (diese Seite) -->
+            <li><a href="diy.html">DIY</a></li>                              <!-- Menüpunkt 4 -->
+            <li><a href="kontakt.html">Kontakt</a></li>                      <!-- Menüpunkt 5 -->
+        </ul>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
+        <img src="img/startseite/button_520415.png" alt="">                  <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
+    </button>
+</header>
+
+
+
+<!--MAIN Hauptteil: Die Kirsche. -->
+<main>
+    <section class="entstehung">                                         <!-- Bereich Entstehung, class="entstehung" ist der Name fürs CSS -->
+        <h1>Die Entstehung<br>der Kirsche</h1>                           <!-- Haupttitel der Seite, br = Zeilenumbruch -->
+        <img class="baum" src="img/die-kirsche/Kirschbaum.png">          <!-- Foto der Baum -->
+    </section>
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FOOTER gleich wie beim index.html -->
+<footer>                                                                    <!-- Fussbereich der Seite, steht auf jeder Seite gleich -->
+    <address>                                                               <!-- Spalte 1: Kontaktdaten -->
+        <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
+        <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link -->
+    </address>                                                              <!-- Ende der Kontaktdaten -->
+
+    <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse -->
+
+    <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
+        <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
+        <a href="impressum.html">Impressum</a>                              <!-- Link zur Impressum-Seite -->
+    </div>                                                                  <!-- Ende der dritten Spalte -->
+</footer>                                                                   <!-- Ende des Fussbereichs -->
+
+</body>
+</html>

@@ -1,10 +1,72 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+<!DOCTYPE html>                                                             <!-- Sagt dem Browser: Das ist eine HTML5-Seite -->
+<html lang="de" data-theme="dark">                                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
+<head>                                                                      <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
+    <meta charset="UTF-8">                                                   <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
+    <title>Über mich</title>                                                 <!-- Text im Browser-Tab -->
+    <link rel="stylesheet" href="css/fonts.css">                             <!-- Verbindet die Datei mit den Schriften -->
+    <link rel="stylesheet" href="css/resets.css">                            <!-- Verbindet die Datei mit dem Reset -->
+    <link rel="stylesheet" href="css/style.css">                             <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
 </head>
-<body>
+
+
+<body>                                                                       <!-- Körper: alles, was man auf der Seite sieht -->
+
+
+<!--HEADER gleich wie beim index.html -->
+<header>                                                                     <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
+    <a href="index.html" class="logo">                                       <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
+        <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">   <!-- Das Logo-Bild mit Ersatztext -->
+    </a>                                                                     <!-- Ende des Logo-Links -->
+
+    <nav aria-label="Hauptnavigation">                                       <!-- Navigation, aria-label = Name für Screenreader -->
+        <ul>                                                                 <!-- Liste der Menüpunkte -->
+            <li><a href="index.html">Startseite</a></li>                     <!-- Menüpunkt 1 -->
+            <li><a href="ueber-mich.html">Über mich</a></li>                 <!-- Menüpunkt 2 (diese Seite) -->
+            <li><a href="die-kirsche.html">Die Kirsche</a></li>           <!-- Menüpunkt 3 -->
+            <li><a href="diy.html">DIY</a></li>                              <!-- Menüpunkt 4 -->
+            <li><a href="kontakt.html">Kontakt</a></li>                      <!-- Menüpunkt 5 -->
+        </ul>
+    </nav>
+
+    <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
+        <img src="img/startseite/button_520415.png" alt="">                  <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
+    </button>
+</header>
+
+
+<!--MAIN Hauptteil: Über mich. -->
+<main>                                                                       <!-- Hauptinhalt der Seite, es gibt nur ein main pro Seite -->
+
+    <section class="ueber-mich">                                             <!-- Bereich Über mich, class="ueber-mich" ist der Name fürs CSS -->
+
+        <img class="portrait" src="img/ueber-mich/linda-2.png" alt="Portrait von Linda">   <!-- Bild links, alt = Beschreibung des Bildes -->
+
+        <div class="ueber-mich-text">                                         <!-- Schachtel, die Titel, Texte und Link zusammenhält -->
+            <h1>Über mich</h1>                                                <!-- Haupttitel der Seite -->
+            <p>Schon seit meiner Kindheit gehören Kirschen zu meinen Lieblingsfrüchten. Als ich noch klein war, ging ich mit meinem Grosi jeweils Kirschen ablesen. Diese gemeinsame Zeit ist für mich eine besonders schöne Kindheitserinnerung. Noch heute erinnern mich Kirschen an diese unbeschwerten Sommertage.</p>   <!-- Absatz 1 -->
+            <p>Doch nicht nur die süssen Früchte begeistern mich, sondern auch die vielen Möglichkeiten, sie weiterzuverarbeiten. Anstatt die Kirschsteine wegzuwerfen, sammle ich sie und nähe daraus meine eigenen Kirschsteinkissen. Dabei kann ich meiner Kreativität freien Lauf lassen und gleichzeitig etwas Nachhaltiges und Nützliches herstellen.</p>   <!-- Absatz 2 -->
+            <p>Auf dieser Webseite möchte ich meine Begeisterung für Kirschen mit dir teilen, dir die vielseitigen Eigenschaften dieser kleinen Frucht näherbringen und dich mit kreativen DIY-Ideen zum Selbermachen inspirieren.</p>   <!-- Absatz 3 -->
+            <a href="kontakt.html">Mehr über mich ---></a>                      <!-- Link zur Kontaktseite -->
+        </div>                                                                  <!-- Ende der Text-Schachtel -->
+
+    </section>
+
+</main>
+<!-- FOOTER gleich wie beim index.html -->
+<footer>                                                                    <!-- Fussbereich der Seite, steht auf jeder Seite gleich -->
+    <address>                                                               <!-- Spalte 1: Kontaktdaten -->
+        <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
+        <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link -->
+    </address>                                                              <!-- Ende der Kontaktdaten -->
+
+    <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse -->
+
+    <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
+        <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
+        <a href="impressum.html">Impressum</a>                              <!-- Link zur Impressum-Seite -->
+    </div>                                                                  <!-- Ende der dritten Spalte -->
+</footer>                                                                   <!-- Ende des Fussbereichs -->
 
 </body>
 </html>
