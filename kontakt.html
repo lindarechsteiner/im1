@@ -1,55 +1,81 @@
-<!DOCTYPE html>                                                             <!-- Sagt dem Browser: Das ist eine HTML5-Seite -->
-<html lang="de" data-theme="dark">                                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
-<head>                                                                      <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
-    <meta charset="UTF-8">                                                   <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
-    <title>Kontakt</title>                                                 <!-- Text im Browser-Tab -->
-    <link rel="stylesheet" href="css/fonts.css">                             <!-- Verbindet die Datei mit den Schriften -->
-    <link rel="stylesheet" href="css/resets.css">                            <!-- Verbindet die Datei mit dem Reset -->
-    <link rel="stylesheet" href="css/style.css">                             <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
-</head>
+<!DOCTYPE html>                                                                             <!-- Sagt dem Browser: Das ist eine HTML5-Seite -->
+<html lang="de" data-theme="dark">                                                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
+        <head>                                                                              <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
+            <meta charset="UTF-8">                                                          <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">          <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
+            <title>Kontakt</title>                                                          <!-- Text im Browser-Tab -->
+            <link rel="stylesheet" href="css/fonts.css">                                    <!-- Verbindet die Datei mit den Schriften -->
+            <link rel="stylesheet" href="css/resets.css">                                   <!-- Verbindet die Datei mit dem Reset -->
+            <link rel="stylesheet" href="css/style.css">                                    <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
+        </head>
 
 
-<body>                                                                       <!-- Körper: alles, was man auf der Seite sieht -->
+    <body>                                                                                  <!-- Körper: alles, was man auf der Seite sieht -->
+        <!--HEADER gleich wie beim index.html -->
+        <header>                                                                             <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
+        <a href="index.html" class="logo">                                                   <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
+            <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">                      <!-- Das Logo-Bild mit Ersatztext -->
+            </a>                                                                             <!-- Ende des Logo-Links -->
+
+            <nav aria-label="Hauptnavigation">                                              <!-- Navigation, aria-label = Name für Screenreader -->
+             <ul>                                                                           <!-- Liste der Menüpunkte -->
+                    <li><a href="index.html">Startseite</a></li>                            <!-- Menüpunkt 1 -->
+                    <li><a href="ueber-mich.html">Über mich</a></li>                        <!-- Menüpunkt 2  -->
+                    <li><a href="die-kirsche.html">Die Kirsche</a></li>                     <!-- Menüpunkt 3  -->
+                    <li><a href="diy.html">DIY</a></li>                                     <!-- Menüpunkt 4 -->
+                    <li><a href="kontakt.html">Kontakt</a></li>                             <!-- Menüpunkt 5 (diese Seite) -->
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
+                <img src="img/startseite/button_520415.png" alt="">                          <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
+            </button>
+         </header>
 
 
-<!--HEADER gleich wie beim index.html -->
-<header>                                                                     <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
-    <a href="index.html" class="logo">                                       <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
-        <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">   <!-- Das Logo-Bild mit Ersatztext -->
-    </a>                                                                     <!-- Ende des Logo-Links -->
+        <!-- MAIN: Hauptinhalt der Seite -->
+        <main>                                                                               <!-- Hauptinhalt, es gibt nur ein main pro Seite -->
+            <section class="kontakt">                                                            <!-- Bereich Kontakt, class="kontakt" ist der Name fürs CSS -->
 
-    <nav aria-label="Hauptnavigation">                                       <!-- Navigation, aria-label = Name für Screenreader -->
-        <ul>                                                                 <!-- Liste der Menüpunkte -->
-            <li><a href="index.html">Startseite</a></li>                     <!-- Menüpunkt 1 -->
-            <li><a href="ueber-mich.html">Über mich</a></li>                 <!-- Menüpunkt 2  -->
-            <li><a href="die-kirsche.html">Die Kirsche</a></li>              <!-- Menüpunkt 3  -->
-            <li><a href="diy.html">DIY</a></li>                              <!-- Menüpunkt 4 -->
-            <li><a href="kontakt.html">Kontakt</a></li>                      <!-- Menüpunkt 5 (diese Seite) -->
-        </ul>
-    </nav>
-
-    <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
-        <img src="img/startseite/button_520415.png" alt="">                  <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
-    </button>
-</header>
+                <div class="kontakt-text">                                                       <!-- Schachtel für alles, was links steht -->
+                    <h1>Kontakt<br>aufnehmen</h1>                                                   <!-- Haupttitel der Seite, br = Zeilenumbruch -->
+                    <p>Du hast Fragen, eine Idee oder möchtest einfach Hallo sagen?<br>Ich freue mich auf deine Nachricht!</p>   <!-- Einladender Text -->
 
 
+                <!-- Formular: Besucher können mir eine Nachricht schreiben -->
+                    <form action="#" method="post">                                  <!-- form = Formular, action="#" heisst: es wird noch nirgends hin gesendet -->
 
-<!-- FOOTER gleich wie beim index.html -->
-<footer>                                                                    <!-- Fussbereich der Seite, steht auf jeder Seite gleich -->
-    <address>                                                               <!-- Spalte 1: Kontaktdaten -->
-        <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
-        <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link -->
-    </address>                                                              <!-- Ende der Kontaktdaten -->
+                        <label for="name">Name</label>                                  <!-- Beschriftung, for verbindet sie mit dem Feld darunter -->
+                        <input type="text" id="name" name="name" required>              <!-- Eingabefeld für den Namen, required = Pflichtfeld -->
 
-    <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse -->
+                     <label for="email">E-Mail</label>                               <!-- Beschriftung für die E-Mail -->
+                        <input type="email" id="email" name="email" required>           <!-- Eingabefeld, type="email" prüft, ob es eine E-Mail-Adresse ist -->
 
-    <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
-        <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
-        <a href="impressum.html">Impressum</a>                              <!-- Link zur Impressum-Seite -->
-    </div>                                                                  <!-- Ende der dritten Spalte -->
-</footer>                                                                   <!-- Ende des Fussbereichs -->
+                        <label for="nachricht">Nachricht</label>                     <!-- Beschriftung für die Nachricht -->
+                        <textarea id="nachricht" name="nachricht" rows="5" required></textarea>   <!-- Grosses Textfeld mit 5 Zeilen -->
 
-</body>
+                        <button type="submit" class="button">Nachricht schreiben &rarr;</button>   <!-- Absende-Knopf, benutzt das Aussehen der Buttons von der DIY-Seite -->
+                    </form>
+                </div>
+                <img class="kontakt-bild" src="img/kontakt/kontaktkirsche.png" alt="Zwei glänzende Kirschen mit Kirschblüte und rosa Blütenblättern">   <!-- Bild rechts -->
+            </section>                                                                          <!-- Ende des Bereichs Kontakt -->
+
+        </main>
+
+
+        <!-- FOOTER gleich wie beim index.html -->
+        <footer>                                                                    <!-- Fussbereich der Seite, steht auf jeder Seite gleich -->
+            <address>                                                               <!-- Spalte 1: Kontaktdaten -->
+                <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
+                <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link -->
+            </address>                                                              <!-- Ende der Kontaktdaten -->
+
+         <p>Kirschenstrasse 12<br>1200 Kirsche</p>                                  <!-- Spalte 2: Adresse -->
+
+         <div>                                                                      <!-- Spalte 3: Schachtel für Copyright und Impressum -->
+                <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
+                <a href="impressum.html">Impressum</a>                              <!-- Link zur Impressum-Seite -->
+            </div>                                                                  <!-- Ende der dritten Spalte -->
+        </footer>                                                                   <!-- Ende des Fussbereichs -->
+    </body>
 </html>
