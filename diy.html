@@ -1,105 +1,100 @@
 <!DOCTYPE html>                                                             <!-- Sagt dem Browser: Das ist eine HTML5-Seite -->
 <html lang="de" data-theme="dark">                                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
-<head>                                                                      <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
-    <meta charset="UTF-8">                                                   <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
-    <title>DIYs</title>                                                      <!-- Text im Browser-Tab -->
-    <link rel="stylesheet" href="css/fonts.css">                             <!-- Verbindet die Datei mit den Schriften -->
-    <link rel="stylesheet" href="css/resets.css">                            <!-- Verbindet die Datei mit dem Reset -->
-    <link rel="stylesheet" href="css/style.css">                             <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
-</head>
+
+    <head>                                                                      <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
+        <meta charset="UTF-8">                                                   <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
+        <title>DIYs</title>                                                      <!-- Text im Browser-Tab -->
+        <link rel="stylesheet" href="css/fonts.css">                             <!-- Verbindet die Datei mit den Schriften -->
+        <link rel="stylesheet" href="css/resets.css">                            <!-- Verbindet die Datei mit dem Reset -->
+        <link rel="stylesheet" href="css/style.css">                             <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
+    </head>
 
 
-<body>                                                                       <!-- Körper: alles, was man auf der Seite sieht -->
+    <body>                                                                       <!-- Körper: alles, was man auf der Seite sieht -->
+
+        <!--HEADER gleich wie beim index.html -->
+        <header>                                                                     <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
+             <a href="index.html" class="logo">                                       <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
+                 <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">          <!-- Das Logo-Bild mit Ersatztext -->
+            </a>                                                                     <!-- Ende des Logo-Links -->
+
+            <nav aria-label="Hauptnavigation">                                       <!-- Navigation, aria-label = Name für Screenreader -->
+                <ul>                                                                 <!-- Liste der Menüpunkte -->
+                    <li><a href="index.html">Startseite</a></li>                     <!-- Menüpunkt 1 -->
+                    <li><a href="ueber-mich.html">Über mich</a></li>                 <!-- Menüpunkt 2  -->
+                    <li><a href="die-kirsche.html">Die Kirsche</a></li>              <!-- Menüpunkt 3  -->
+                    <li><a href="diy.html">DIY</a></li>                              <!-- Menüpunkt 4 (diese Seite) -->
+                    <li><a href="kontakt.html">Kontakt</a></li>                      <!-- Menüpunkt 5 -->
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
+                <img src="img/startseite/button_520415.png" alt="">                  <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
+            </button>
+        </header>
+
+        <!-- MAIN: Hauptinhalt der Seite -->
+        <main>                                                                       <!-- Hauptinhalt, es gibt nur ein main pro Seite -->
+
+            <section class="diy">                                                    <!-- Bereich DIY, class="diy" ist der Name fürs CSS -->
+
+                <!-- Titelbereich: Titel links, kurzer Text rechts -->
+                <div class="diy-kopf">                                               <!-- Schachtel, die Titel und Text nebeneinander hält -->
+                    <h1>Kreative DIYs<br>mit Kirschen</h1>                           <!-- Haupttitel der Seite, br = Zeilenumbruch -->
+                    <p>Drei einfache DIY (do it yourself) Projekte, die zeigen, wie vielseitig die Kirsche ist.</p>   <!-- Kurze Einleitung -->
+                </div>                                                               <!-- Ende des Titelbereichs -->
+
+                <!-- Karten: drei DIY-Projekte, später nebeneinander -->
+                <div class="karten">                                                 <!-- Schachtel, die später die drei Karten nebeneinander hält -->
+
+                    <!-- Karten 1: Kirschkernkissen -->
+                    <article class="karte">                                          <!-- Karte 1, article = ein in sich abgeschlossener Inhalt -->
+                        <img src="img/diy/kirschkernkissen.png" alt="Kirschkernkissen mit Kirschmotiv auf hellem Stoff">   <!-- Bild oben in der Karte -->
+                        <div class="karte-text">                                     <!-- Schachtel für Titel, Text und Button -->
+                            <h2>Kirschkernkissen</h2>                                <!-- Titel der Karte, h2 = Überschrift der zweiten Ebene -->
+                            <p>Das natürliche Wärmekissen zum Entspannen - einfach selbst gemacht.</p>   <!-- Kurzbeschreibung -->
+                            <a href="#" class="button">Zum DIY &rarr;</a>            <!-- Platzhalter-Link ohne Ziel, &rarr; ist ein Pfeil nach rechts -->
+                        </div>                                                       <!-- Ende der Text-Schachtel -->
+                    </article>                                                        <!-- Ende Karte 1 -->
+
+                    <!-- Karten 2: Kirschmarmelade -->
+                    <article class="karte">                                          <!-- Karte 2 -->
+                        <img src="img/diy/kirschmarmelade.png" alt="Glas mit roter Kirschmarmelade neben frischen Kirschen">   <!-- Bild oben in der Karte -->
+                        <div class="karte-text">                                     <!-- Schachtel für Titel, Text und Button -->
+                            <h2>Kirschmarmelade</h2>                                 <!-- Titel der Karte -->
+                            <p>Fruchtig, süss und ganz einfach - deine eigene Kirschmarmelade.</p>   <!-- Kurzbeschreibung -->
+                            <a href="#" class="button">Zum DIY &rarr;</a>            <!-- Platzhalter-Link ohne Ziel -->
+                        </div>                                                       <!-- Ende der Text-Schachtel -->
+                    </article>                                                       <!-- Ende Karte 2 -->
+
+                    <!-- Karten 3: Kirschen Lippenpflege -->
+                    <article class="karte">                                          <!-- Karte 3 -->
+                        <img src="img/diy/kirschen-lippenpflege.png" alt="Dose mit roter Lippenpflege neben zwei Kirschen">   <!-- Bild oben in der Karte -->
+                        <div class="karte-text">                                     <!-- Schachtel für Titel, Text und Button -->
+                            <h2>Kirsch Lippenpflege</h2>                             <!-- Titel der Karte -->
+                            <p>Ein pflegender Lippenstift mit zartem Kirschglanz - als DIY-Projekt.</p>   <!-- Kurzbeschreibung -->
+                            <a href="#" class="button">Zum DIY &rarr;</a>            <!-- Platzhalter-Link ohne Ziel -->
+                        </div>                                                       <!-- Ende der Text-Schachtel -->
+                    </article>                                                       <!-- Ende Karte 3 -->
+                </div>                                                               <!-- Ende der Karten-Schachtel -->
+            </section>                                                               <!-- Ende des Bereichs DIY -->
+        </main>                                                                      <!-- Ende des Hauptinhalts -->
 
 
-<!--HEADER gleich wie beim index.html -->
-<header>                                                                     <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
-    <a href="index.html" class="logo">                                       <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
-        <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">          <!-- Das Logo-Bild mit Ersatztext -->
-    </a>                                                                     <!-- Ende des Logo-Links -->
+        <!-- FOOTER gleich wie beim index.html -->
+        <footer>                                                                    <!-- Fussbereich der Seite, steht auf jeder Seite gleich -->
+            <address>                                                               <!-- Spalte 1: Kontaktdaten -->
+                <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
+                <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link -->
+            </address>                                                              <!-- Ende der Kontaktdaten -->
 
-    <nav aria-label="Hauptnavigation">                                       <!-- Navigation, aria-label = Name für Screenreader -->
-        <ul>                                                                 <!-- Liste der Menüpunkte -->
-            <li><a href="index.html">Startseite</a></li>                     <!-- Menüpunkt 1 -->
-            <li><a href="ueber-mich.html">Über mich</a></li>                 <!-- Menüpunkt 2  -->
-            <li><a href="die-kirsche.html">Die Kirsche</a></li>              <!-- Menüpunkt 3  -->
-            <li><a href="diy.html">DIY</a></li>                              <!-- Menüpunkt 4 (diese Seite) -->
-            <li><a href="kontakt.html">Kontakt</a></li>                      <!-- Menüpunkt 5 -->
-        </ul>
-    </nav>
+            <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse -->
 
-    <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
-        <img src="img/startseite/button_520415.png" alt="">                  <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
-    </button>
-</header>
-
-<!-- MAIN: Hauptinhalt der Seite -->
-<main>                                                                       <!-- Hauptinhalt, es gibt nur ein main pro Seite -->
-
-    <section class="diy">                                                    <!-- Bereich DIY, class="diy" ist der Name fürs CSS -->
-
-        <!-- Titelbereich: Titel links, kurzer Text rechts -->
-        <div class="diy-kopf">                                               <!-- Schachtel, die Titel und Text nebeneinander hält -->
-            <h1>Kreative DIYs<br>mit Kirschen</h1>                           <!-- Haupttitel der Seite, br = Zeilenumbruch -->
-            <p>Drei einfache DIY (do it yourself) Projekte, die zeigen, wie vielseitig die Kirsche ist.</p>   <!-- Kurze Einleitung -->
-        </div>                                                               <!-- Ende des Titelbereichs -->
-
-        <!-- Karten: drei DIY-Projekte, später nebeneinander -->
-        <div class="karten">                                                 <!-- Schachtel, die später die drei Karten nebeneinander hält -->
-
-
-            <!-- Karten 1: Kirschkernkissen -->
-            <article class="karte">                                          <!-- Karte 1, article = ein in sich abgeschlossener Inhalt -->
-                <img src="img/diy/kirschkernkissen.png" alt="Kirschkernkissen mit Kirschmotiv auf hellem Stoff">   <!-- Bild oben in der Karte -->
-                <div class="karte-text">                                     <!-- Schachtel für Titel, Text und Button -->
-                    <h2>Kirschkernkissen</h2>                                <!-- Titel der Karte, h2 = Überschrift der zweiten Ebene -->
-                    <p>Das natürliche Wärmekissen zum Entspannen - einfach selbst gemacht.</p>   <!-- Kurzbeschreibung -->
-                    <a href="#" class="button">Zum DIY &rarr;</a>            <!-- Platzhalter-Link ohne Ziel, &rarr; ist ein Pfeil nach rechts -->
-                </div>                                                       <!-- Ende der Text-Schachtel -->
-            </article>                                                        <!-- Ende Karte 1 -->
-
-            <!-- Karten 2: Kirschmarmelade -->
-            <article class="karte">                                          <!-- Karte 2 -->
-                <img src="img/diy/kirschmarmelade.png" alt="Glas mit roter Kirschmarmelade neben frischen Kirschen">   <!-- Bild oben in der Karte -->
-                <div class="karte-text">                                     <!-- Schachtel für Titel, Text und Button -->
-                    <h2>Kirschmarmelade</h2>                                 <!-- Titel der Karte -->
-                    <p>Fruchtig, süss und ganz einfach - deine eigene Kirschmarmelade.</p>   <!-- Kurzbeschreibung -->
-                    <a href="#" class="button">Zum DIY &rarr;</a>            <!-- Platzhalter-Link ohne Ziel -->
-                </div>                                                       <!-- Ende der Text-Schachtel -->
-            </article>                                                       <!-- Ende Karte 2 -->
-
-            <!-- Karten 3: Kirschen Lippenpflege -->
-            <article class="karte">                                          <!-- Karte 3 -->
-                <img src="img/diy/kirschen-lippenpflege.png" alt="Dose mit roter Lippenpflege neben zwei Kirschen">   <!-- Bild oben in der Karte -->
-                <div class="karte-text">                                     <!-- Schachtel für Titel, Text und Button -->
-                    <h2>Kirsch Lippenpflege</h2>                             <!-- Titel der Karte -->
-                    <p>Ein pflegender Lippenstift mit zartem Kirschglanz - als DIY-Projekt.</p>   <!-- Kurzbeschreibung -->
-                    <a href="#" class="button">Zum DIY &rarr;</a>            <!-- Platzhalter-Link ohne Ziel -->
-                </div>                                                       <!-- Ende der Text-Schachtel -->
-            </article>                                                       <!-- Ende Karte 3 -->
-
-        </div>                                                               <!-- Ende der Karten-Schachtel -->
-    </section>                                                               <!-- Ende des Bereichs DIY -->
-
-</main>                                                                      <!-- Ende des Hauptinhalts -->
-
-
-
-<!-- FOOTER gleich wie beim index.html -->
-<footer>                                                                    <!-- Fussbereich der Seite, steht auf jeder Seite gleich -->
-    <address>                                                               <!-- Spalte 1: Kontaktdaten -->
-        <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
-        <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link -->
-    </address>                                                              <!-- Ende der Kontaktdaten -->
-
-    <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse -->
-
-    <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
-        <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
-        <a href="impressum.html">Impressum</a>                              <!-- Link zur Impressum-Seite -->
-    </div>                                                                  <!-- Ende der dritten Spalte -->
-</footer>                                                                   <!-- Ende des Fussbereichs -->
-
-</body>
+            <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
+                <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
+                <a href="impressum.html">Impressum</a>                              <!-- Link zur Impressum-Seite -->
+            </div>                                                                  <!-- Ende der dritten Spalte -->
+        </footer>                                                                   <!-- Ende des Fussbereichs -->
+    </body>
 </html>

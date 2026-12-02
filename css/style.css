@@ -8,12 +8,11 @@
     --font-size-text: 19px;                                     /* Fliesstext, Menü, Footer, Buttons */
     --font-size-title: 29px;                                    /* Mittlere Titel: Phasen, Willkommen, Satz auf der Startseite */
     --font-size-h1: 48px;                                       /* Haupttitel der Unterseiten */
-    --font-size-hero: 96px;                                     /* Grosser Titel der Startseite */
+    --font-size-startseite: 96px;                               /* Grosser Titel der Startseite */
     --footer-background: #E8B8C0;                               /* Hintergrundfarbe Footer */
     --footer-text: #520415;                                     /* Schriftfarbe Footer */
     --card-background: #F5D3D5;                                 /* Hintergrundfarbe der DIY-Karten */
     --card-text: #520415;                                       /* Schriftfarbe auf den Karten */
-
 }
 
 
@@ -54,20 +53,15 @@ header {                                                        /* Der Kopfberei
     display: flex;                                              /* Logo, Menü und Knopf stehen nebeneinander */
     align-items: center;                                        /* Alle stehen senkrecht in der Mitte */
     gap: 60px;                                                  /* Abstand zwischen Logo, Menü und Knopf */
-    padding: 15px 60px;                                         /* Abstand innen: 15px oben und unten, 60px links und rechts */
+    padding: 40px 30px;                                         /* Abstand innen: 40px oben und unten, 30px links und rechts */
     background-color: var(--header-background);                 /* Hintergrundfarbe aus der Variable (rosa) */
 }
 .logo img {                                                     /* Nur das Logo, weil der Link class="logo" hat */
-    height: 100px;                                              /* Das Logo wird 70px hoch */
+    height: 100px;                                              /* Das Logo wird 100px hoch */
     width: auto;                                                /* Die Breite passt sich an, damit es nicht verzerrt wird */
     display: block;                                             /* Entfernt den kleinen Leerraum unter Bildern */
-    margin: -30px 0;                                            /* Minus 15px oben und unten: gleicht den leeren Bildrand aus, der Balken wird dünner */
+    margin: -30px 0;                                            /* Minus 30px oben und unten: gleicht den leeren Bildrand aus, der Balken wird dünner */
 }
-
-nav {                                                           /* Die Navigation als Ganzes */
-    margin-left: 0px;                                           /* Kein zusätzlicher Abstand links: das Menü steht direkt neben dem Logo*/
-}
-
 
 nav ul {                                                        /* Die Liste im Menü */
     list-style: none;                                           /* Entfernt die Aufzählungspunkte */
@@ -100,95 +94,60 @@ nav a:hover {                                                   /* Wenn die Maus
     display: block;                                             /* Entfernt den kleinen Leerraum unter Bildern */
 }
 
-
-
-
-/* Logo im Header */
-header img{                                                     /* Gilt für alle Bilder, die im header stehen */
-    height: 150px;                                              /* Das Logo wird 150px hoch */
-    width: auto;                                                /* Die Breite passt sich an, damit das Logo nicht verzerrt wird */
-    display: block;                                             /* Entfernt den kleinen Leerraum, den Bilder unten haben */
-}
-
-header {                                                        /* Der Kopfbereich der Seite */
-    display: flex;                                              /* Flexbox: Logo und Menü stehen nebeneinander statt untereinander */
-    justify-content: space-between;                             /* Logo ganz nach links, Menü ganz nach rechts */
-    align-items: center;                                        /* Beide stehen auf der gleichen Höhe, senkrecht zentriert */
-    padding: 40px 30px;                                         /* Abstand innen: 40px oben und unten, 30px links und rechts */
-    background-color: var(--header-background);                 /* Hintergrundfarbe Header */
-}
-
-
-
-/* HERO: TITELBEREICH DER STARTSEITE */
-.hero {
+/* STARTSEITE: Titelbereich mit Titel, Kirschenbild und Blütenzweigen */
+.startseite {                                                   /* Der Bereich oben auf der Startseite (class="startseite" im HTML) */
     text-align: center;                                         /* Zentriert Text und Bild */
-    position: relative;                                         /* Der Hero wird zum Bezugspunkt für die Blüten, die sich daran ausrichten */
+    position: relative;                                         /* Bezugspunkt für die Blütenzweige, die sich daran ausrichten */
+    overflow: hidden;                                           /* Was über den Rand ragt, wird abgeschnitten, kein seitliches Scrollen */
 }
 
-.hero h1{                                                       /* Der Titel im Hero */
+.startseite h1 {                                                /* Der grosse Titel «Die Kirsche» */
     font-size: 96px;                                            /* Sehr grosse Schrift */
     text-transform: uppercase;                                  /* Zeigt den Text in Grossbuchstaben an */
     line-height: 1;                                             /* Zeilenabstand enger */
     text-align: left;                                           /* Beide Zeilen beginnen links, wie im Figma */
     width: fit-content;                                         /* Der Titel ist nur so breit wie der Text selbst */
-    margin: 100px auto -170px;                                      /* Oben 0, links und rechts auto = Block mittig, unten -170px = Bild rutscht weiter nach oben */
+    margin: 100px auto -170px;                                  /* Oben 100px, links und rechts auto = mittig, unten -170px = das Bild rutscht unter den Titel */
     transform: translateX(-60px);                               /* Schiebt den Titel 60px nach links */
     position: relative;                                         /* Nötig, damit z-index funktioniert */
     z-index: 1;                                                 /* Der Titel liegt vor dem Bild */
 }
 
-.hero img{                                                       /* Das Kirschenbild im Hero */
-    width: 500px;                                                /* Breite des Bildes */
-    max-width: 100%;                                             /* Nie breiter als der Bildschirm */
-    height: auto;                                                /* Höhe passt sich an */
+.startseite img {                                               /* Das Kirschenbild */
+    width: 500px;                                               /* Breite des Bildes */
+    max-width: 100%;                                            /* Nie breiter als der Bildschirm */
+    height: auto;                                               /* Höhe passt sich an */
 }
 
-.hero p{                                                         /* Der Satz unter dem Bild */
-    font-size: 24px;                                             /* Etwas grössere Schrift */
-    max-width: 500px;                                            /* Halbfett */
-    margin:auto;
-    margin-top: 30px;                                            /* Abstand nach oben zum Bild */
-    font-family: var(--font-family-alternative), serif;
+.startseite p {                                                 /* Der Satz unter dem Bild */
+    font-size: 24px;                                            /* Etwas grössere Schrift */
+    max-width: 500px;                                           /* Der Text wird höchstens 500px breit, so entstehen zwei Zeilen */
+    margin: 30px auto 0;                                        /* Oben 30px Abstand zum Bild, links und rechts auto = mittig, unten 0 */
+    font-family: var(--font-family-alternative), serif;         /* Textschrift Archivo */
 }
 
-/* BLÜTENZWEIGE IM HERO */
-.hero .blueten {                                                /* Beide Blütenzweige */
+.startseite .blueten {                                          /* Beide Blütenzweige */
     position: absolute;                                         /* Frei platziert, ohne im Textfluss Platz zu brauchen */
     width: 250px;                                               /* Breite der Zweige */
     height: auto;                                               /* Höhe passt sich an */
-}                                                               /* Ende .blueten */
-
-.hero .blueten-links {                                          /* Der Zweig links */
-    left: 0;                                                    /* Klebt am linken Rand */
-    top: 20px;                                                  /* 20px vom oberen Rand des Heros */
 }
 
-.hero .blueten-rechts {                                         /* Der Zweig rechts */
-    right: 0;                                                   /* Klebt am rechten Rand */
-    top: 220px;                                                  /* Tiefer als der linke, wie im Figma */
+.startseite .blueten-links {                                    /* Der Zweig links */
+    left: -10px;                                                /* 10px über den linken Rand hinaus, das Stielende ist abgeschnitten */
+    top: 20px;                                                  /* 20px vom oberen Rand der Startseite */
 }
 
-.hero .blueten-links {                                          /* Der Zweig links */
-    left: -10px;                                                /* Schiebt den Zweig 80px über den linken Rand hinaus, das Stielende ist abgeschnitten */
-    top: 20px;                                                  /* 20px vom oberen Rand des Heros */
-}
-
-.hero .blueten-rechts {                                         /* Der Zweig rechts */
-    right: -15px;                                               /* Schiebt den Zweig 80px über den rechten Rand hinaus */
+.startseite .blueten-rechts {                                   /* Der Zweig rechts */
+    right: -15px;                                               /* 15px über den rechten Rand hinaus */
     top: 220px;                                                 /* Tiefer als der linke, wie im Figma */
 }
 
-.hero {                                                         /* Alles mit class="hero" */
-    text-align: center;                                         /* Zentriert Text und Bild */
-    position: relative;                                         /* Der Hero wird zum Bezugspunkt für die Blüten */
-    overflow: hidden;                                           /* Alles, was über den Rand des Heros ragt, wird abgeschnitten, kein Scrollen */
-}
+
 
 /* Willkommen: Einleitungstext */
 .willkommen{                                                    /* Alles mit class="willkommen" */
     max-width: 700px;                                           /* Der Textblock wird höchstens 700px breit, damit die Zeilen nicht zu lang werden */
-    margin: 150px auto 300px;                                   /* Abstand oben und unten 80px, links und rechts auto = der Block steht in der Mitte */
+    margin: 150px auto 300px;                                   /* Oben 150px Abstand, links und rechts auto = der Block steht in der Mitte, unten 300px Abstand */
     padding: 0 30px;                                            /* Innenabstand links und rechts 30px, damit der Text auf dem Handy nicht am Rand klebt */
 }
 
@@ -257,7 +216,7 @@ footer div a {                                                  /* Nur der Impre
 }
 
 .ueber-mich-text h1 {                           /* Nur der Titel in der Über-mich-Text-Schachtel */
-    font-size: 48px;                            /* Titelgrösse 3rem */
+    font-size: 48px;                            /* Titelgrösse 48px */
     text-transform: uppercase;                  /* Zeigt den Text in Grossbuchstaben an, wie im Figma */
     line-height: 1.1;                           /* Zeilenabstand enger */
     margin-bottom: 30px;                        /* Abstand zwischen Titel und erstem Absatz */
@@ -268,6 +227,20 @@ footer div a {                                                  /* Nur der Impre
     hyphens: auto;                              /* Der Browser trennt lange Wörter am Zeilenende, das vermeidet grosse Lücken */
     margin-bottom: 20px;                        /* Abstand nach jedem Absatz, damit sie nicht zusammenkleben */
 }
+.ueber-mich-text .button {                      /* Der Button «Mehr über mich» in der Über-mich-Text-Schachtel */
+    display: inline-flex;                       /* Der Button ist nur so breit wie sein Inhalt */
+    gap: 20px;                                  /* Abstand zwischen Text und Pfeil */
+    margin-top: 10px;                           /* Etwas Abstand zum Absatz darüber */
+    background-color: var(--text-color);        /* Hellrosa gefüllt, wie im Figma */
+    color: var(--backround-color);              /* Dunkelrote Schrift auf dem rosa Button */
+}
+
+.ueber-mich-text .button:hover {                /* Wenn die Maus über dem Button ist */
+    background-color: transparent;              /* Der Button wird durchsichtig */
+    color: var(--text-color);                   /* Die Schrift wird hellrosa */
+}
+
+
 
 
 
@@ -332,15 +305,15 @@ footer div a {                                                  /* Nur der Impre
 }
 
 .pfeil-1 {                                      /* Pfeil bei Phase 1 (oben links) */
-    top: 25%;                                     /* Ganz oben im Baum-Bereich */
-    left: 15%;                                  /* 20% von links, rechts neben dem Titel der ersten Phase */
+    top: 25%;                                   /* Ganz oben im Baum-Bereich */
+    left: 15%;                                  /* 15% von links, rechts neben dem Titel der ersten Phase */
 }
 
 .pfeil-2 {                                      /* Pfeil bei Phase 2 (unten links) */
     bottom: 22%;                                /* 22% vom unteren Rand des Baum-Bereichs, über dem Titel der Befruchtung */
-    left: 16%;                                  /* 12% von links, rechts neben der Nummer 02 */
+    left: 16%;                                  /* 16% von links, rechts neben der Nummer 02 */
     transform: scaleY(-1);                      /* Spiegelt den Pfeil senkrecht: er zeigt jetzt nach rechts oben statt nach rechts unten */
-}                                               /* Ende .pfeil-2 */
+}
 .pfeil-3 {                                      /* Pfeil bei Phase 3 (oben rechts) */
     top: 0;                                     /* Ganz oben im Baum-Bereich */
     right: 28%;                                 /* 22% vom rechten Rand, links neben dem Titel der Fruchtbildung */
@@ -407,14 +380,6 @@ footer div a {                                                  /* Nur der Impre
     height: 270px;                              /* Feste Höhe, damit alle drei Bilder gleich hoch sind */
     object-fit: cover;                          /* Das Bild füllt die Fläche ohne Verzerrung, Überstehendes wird abgeschnitten */
     display: block;                             /* Entfernt den kleinen Leerraum, den Bilder unten haben */
-}
-
-/*04:Bilder für Karten*/
-.karte img {                                    /* Das Bild oben in jeder Karte */
-    width: 100%;                                /* Das Bild füllt die ganze Breite der Karte */
-    height: 270px;                              /* Bildhöhe, im Figma etwas mehr als die Hälfte der Karte */
-    object-fit: cover;                          /* Das Bild füllt die Fläche ohne Verzerrung */
-    display: block;                             /* Entfernt den kleinen Leerraum unter Bildern */
 }
 
 /*04: Kartentext*/
@@ -517,4 +482,33 @@ footer div a {                                                  /* Nur der Impre
     background-color: var(--text-color);        /* Hellrosa gefüllt, wie im Figma */
     font-family: inherit;                       /* Gleiche Schrift wie die Seite */
     cursor: pointer;                            /* Der Mauszeiger wird zur Hand */
+}
+
+
+/* IMPRESSUM */
+.impressum {                                    /* Der ganze Bereich der Impressum-Seite (class="impressum" im HTML) */
+    padding: 60px;                              /* Abstand innen: 60px rundherum */
+    min-height: 90vh;                           /* Mindesthöhe: 90% der Fensterhöhe, damit der Footer nach unten rutscht */
+}
+
+.impressum h1 {                                 /* Der Haupttitel «Impressum» */
+    font-size: 48px;                            /* Titelgrösse 48px, gleich wie auf den anderen Seiten */
+    text-transform: uppercase;                  /* Zeigt den Text in Grossbuchstaben an */
+    margin-bottom: 30px;                        /* Abstand zum ersten Zwischentitel */
+}
+
+.impressum h2 {                                 /* Die Zwischentitel (Haftungsausschluss, Urheberrecht usw.) */
+    font-family: var(--font-family-alternative);   /* Schrift Archivo statt Archivo Black, ruhiger für viele Titel */
+    font-size: 29px;                            /* Schriftgrösse der Zwischentitel */
+    font-weight: 600;                           /* Halbfett */
+    margin-top: 30px;                           /* Abstand nach oben, damit die Abschnitte getrennt wirken */
+}
+
+.impressum p {                                  /* Die Absätze unter den Zwischentiteln */
+    max-width: 1000px;                          /* Der Text wird höchstens 1000px breit, damit die Zeilen nicht zu lang werden */
+    line-height: 1.5;                           /* Zeilenabstand, damit der Text gut lesbar ist */
+}
+
+.impressum a {                                  /* Die Links im Impressum (E-Mail, Telefon, Google Fonts) */
+    color: var(--text-color);                   /* Linkfarbe wie die Schriftfarbe, statt Standard-Blau */
 }

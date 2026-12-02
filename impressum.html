@@ -1,0 +1,98 @@
+<!DOCTYPE html>                                                             <!-- Sagt dem Browser: Das ist eine HTML5-Seite -->
+<html lang="de" data-theme="dark">                                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
+
+  <head>                                                                      <!-- Kopf: Infos für den Browser, man sieht sie nicht auf der Seite -->
+      <meta charset="UTF-8">                                                   <!-- Zeichensatz: damit ä, ö, ü richtig angezeigt werden -->
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">   <!-- Handyansicht: die Seite passt sich der Bildschirmbreite an -->
+      <title>Impressum</title>                                                 <!-- Text im Browser-Tab -->
+      <link rel="stylesheet" href="css/fonts.css">                             <!-- Verbindet die Datei mit den Schriften -->
+      <link rel="stylesheet" href="css/resets.css">                            <!-- Verbindet die Datei mit dem Reset -->
+      <link rel="stylesheet" href="css/style.css">                             <!-- Verbindet meine Style-Datei, hier steht das Aussehen -->
+  </head>
+
+
+  <body>                                                                       <!-- Körper: alles, was man auf der Seite sieht -->
+
+    <!--HEADER gleich wie beim index.html -->
+    <header>                                                                     <!-- Kopfbereich der Seite, auf jeder Seite gleich -->
+      <a href="index.html" class="logo">                                       <!-- Logo als Link zur Startseite, class="logo" ist der Name fürs CSS -->
+        <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">   <!-- Das Logo-Bild mit Ersatztext -->
+      </a>
+
+      <nav aria-label="Hauptnavigation">                                       <!-- Navigation, aria-label = Name für Screenreader -->
+        <ul>                                                                 <!-- Liste der Menüpunkte -->
+            <li><a href="index.html">Startseite</a></li>                     <!-- Menüpunkt 1 -->
+            <li><a href="ueber-mich.html">Über mich</a></li>                 <!-- Menüpunkt 2 -->
+            <li><a href="die-kirsche.html">Die Kirsche</a></li>              <!-- Menüpunkt 3 -->
+            <li><a href="diy.html">DIY</a></li>                              <!-- Menüpunkt 4 -->
+            <li><a href="kontakt.html">Kontakt</a></li>                      <!-- Menüpunkt 5 -->
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">   <!-- Hell/Dunkel-Knopf, die Funktion kommt später mit JavaScript -->
+      <img src="img/startseite/button_520415.png" alt="">                  <!-- Icon im Knopf, alt leer weil es nur Deko ist -->
+      </button>
+    </header>
+
+
+    <!-- MAIN: Hauptinhalt der Seite -->
+    <main>                                                                  <!-- Hauptinhalt, es gibt nur ein main pro Seite -->
+      <section class="impressum">                                         <!-- Bereich Impressum, class="impressum" ist der Name fürs CSS -->
+
+        <h1>Impressum</h1>                                              <!-- Haupttitel der Seite -->
+
+        <h2>Verantwortlich für diese Seite</h2>                         <!-- Zwischentitel -->
+       <p>
+          Linda Rechsteiner<br>                                       <!-- br = Zeilenumbruch -->
+          Pulvermühlestrasse 51<br>
+          7000 Chur<br>
+          Schweiz
+        </p>
+
+        <h2>Kontakt</h2>
+        <p>
+          E-Mail: <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link -->
+          Telefon: <a href="tel:+41772615500">077 261 55 00</a>       <!-- Telefonnummer als Link -->
+        </p>
+
+        <h2>Haftungsausschluss</h2>
+        <p>
+          Die Inhalte dieser Website wurden mit Sorgfalt erstellt. Es wird jedoch keine Gewähr für die Richtigkeit, Vollständigkeit, Zuverlässigkeit und Aktualität der bereitgestellten Informationen übernommen. Soweit gesetzlich zulässig, wird die Haftung für Schäden, die durch die Nutzung dieser Website entstehen, ausgeschlossen.<br>
+          Die Inhalte dieser Website können jederzeit ohne vorherige Ankündigung geändert, ergänzt oder entfernt werden.
+        </p>
+
+        <h2>Haftung für externe Links</h2>
+        <p>Verweise und Links auf Websites Dritter liegen ausserhalb des eigenen Verantwortungsbereichs. Für deren Inhalte wird keine Haftung übernommen. Der Zugriff und die Nutzung solcher Websites erfolgen auf eigene Verantwortung.</p>
+
+        <h2>Bildnachweis und künstliche Intelligenz</h2>
+        <p>Sämtliche Bilder auf dieser Website wurden mithilfe künstlicher Intelligenz (KI) generiert. Sie dienen der visuellen Gestaltung und Veranschaulichung der Inhalte.</p>
+
+        <h2>Schriften</h2>                                              <!-- Neu: Pflichtangabe zu Google Fonts -->
+        <p>Auf dieser Website werden die Schriften «Archivo» und «Archivo Black» von <a href="https://fonts.google.com/">Google Fonts</a> verwendet. Die Schriftdateien sind lokal auf dem Server eingebunden.</p>
+
+        <h2>Urheberrecht</h2>
+        <p>Die selbst erstellten Texte und gestalterischen Elemente dieser Website unterliegen, soweit sie urheberrechtlich geschützt sind, dem geltenden Urheberrecht. Eine Vervielfältigung, Bearbeitung, Verbreitung oder sonstige Weiterverwendung ausserhalb der gesetzlich erlaubten Nutzung bedarf der Zustimmung der jeweiligen Rechteinhaber.</p>
+
+        <h2>Hochschulprojekt</h2>
+        <p>Diese Website entstand im Rahmen eines Studienprojekts an der Fachhochschule Graubünden (FHGR) und dient ausschliesslich Ausbildungszwecken.</p>
+
+      </section>                                                          <!-- Ende des Bereichs Impressum -->
+
+    </main>                                                                 <!-- Ende des Hauptinhalts -->
+
+    <!-- FOOTER: Fussbereich der Seite, steht auf jeder Seite gleich -->
+    <footer>                                                                <!-- Fussbereich der Seite -->
+      <address>                                                           <!-- Spalte 1: Kontaktdaten -->
+        <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link -->
+        <a href="tel:+41772615500">+41 77 261 55 00</a>                 <!-- Telefonnummer als Link -->
+      </address>                                                          <!-- Ende der Kontaktdaten -->
+
+      <p>Kirschenstrasse 12<br>1200 Kirsche</p>                           <!-- Spalte 2: Adresse -->
+
+      <div>                                                               <!-- Spalte 3: Schachtel für Copyright und Impressum -->
+        <p>© 2026 lindarechsteiner</p>                                  <!-- Copyright-Text -->
+        <a href="impressum.html">Impressum</a>                          <!-- Link zur Impressum-Seite -->
+      </div>                                                              <!-- Ende der dritten Spalte -->
+    </footer>                                                               <!-- Ende des Fussbereichs -->
+  </body>                                                                     <!-- Ende des Körpers -->
+</html>                                                                         <!-- Ende der Seite -->

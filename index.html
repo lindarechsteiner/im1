@@ -1,92 +1,89 @@
-<!DOCTYPE html>                                         <!-- Sagt dem Browser: Das ist HTML5 -->
-<html lang="de" data-theme="dark">                      <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
-<head>                                                  <!-- Kopf: Infos für den Browser, nicht sichtbar -->
-    <meta charset="UTF-8">                              <!-- Zeichensatz, damit ä, ö, ü richtig angezeigt werden -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Seite skaliert auf dem Handy richtig -->
-    <title>Die Kirsche</title>                          <!-- Text im Browser-Tab -->
-    <link rel="stylesheet" href="css/fonts.css">        <!-- Zuerst die Schriften laden -->
-    <link rel="stylesheet" href="css/resets.css">       <!-- Dann den Reset -->
-    <link rel="stylesheet" href="css/style.css">        <!-- Zuletzt mein eigenes Styling -->
-</head>                                                 <!-- Ende des Kopfs -->
-<body>                                                  <!-- Körper: alles, was man auf der Seite sieht -->
+<!DOCTYPE html>                                             <!-- Sagt dem Browser: Das ist HTML5 -->
+<html lang="de" data-theme="dark">                          <!-- Wurzel der Seite, Sprache Deutsch und Dark-Mode aktiv -->
+
+    <head>                                                  <!-- Kopf: Informationen für den Browser, nicht sichtbar -->
+        <meta charset="UTF-8">                              <!-- Zeichensatz, damit ä, ö, ü richtig angezeigt werden -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Seite skaliert auf dem Handy richtig -->
+        <title>Die Kirsche</title>                          <!-- Text im Browser-Tab -->
+        <link rel="stylesheet" href="css/fonts.css">        <!-- Zuerst die Schriften laden -->
+        <link rel="stylesheet" href="css/resets.css">       <!-- Dann den Reset -->
+        <link rel="stylesheet" href="css/style.css">        <!-- Zuletzt mein eigenes Styling -->
+    </head>
+
+
+    <body>                                                          <!-- Körper: alles, was man auf der Seite sieht -->
+        <header>                                                    <!-- HEADER: Kopfbereich der Webseite, enthält Logo und Navigation -->
+            <a href="index.html" class="logo">                      <!-- Logo: ein Klick darauf führt zur Startseite -->
+                <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">
+            </a>
+
+            <nav aria-label="Hauptnavigation">                      <!-- Navigation: Bereich für die Hauptlinks der Seite -->
+                <ul>                                                <!-- Liste: enthält alle Menüpunkte s-->
+                    <li><a href="index.html">Startseite</a></li>
+                    <li><a href="ueber-mich.html">Über mich</a></li>
+                    <li><a href="die-kirsche.html">Die Kirsche</a></li>
+                    <li><a href="diy.html">DIY</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <!-- Knopfwechsel Dark-/Light-Mode (Funktion mit JavaScript) -->
+            <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">
+                <img src="img/startseite/button_520415.png" alt="">
+            </button>
+        </header>
 
 
 
-<!-- HEADER: Kopfbereich der Webseite, enthält Logo und Navigation -->
-    <header>
-        <a href="index.html" class="logo">               <!-- Logo: ein Klick darauf führt zur Startseite -->
-            <img src="img/logo/logo_520415.png" alt="Logo Die Kirsche">
-        </a>
+        <main>                                                  <!-- MAIN: der Hauptinhalt der Seite, es gibt nur ein main pro Seite -->
 
-        <nav aria-label="Hauptnavigation">                <!-- Navigation: Bereich für die Hauptlinks der Seite -->
+            <section class="startseite">                              <!-- class="Startseite": Name, mit dem ich den Bereich im CSS anspreche -->
 
+                <!-- Blütenzweige: reine Dekoration, deshalb alt (Screenreader überspringen sie) -->
+                <img class="blueten blueten-links" src="img/blume_links.png" alt="">
+                <img class="blueten blueten-rechts" src="img/blume_rechts.png" alt="">
 
-            <ul>                                          <!-- Liste: enthält alle Menüpunkte s-->
-                <li><a href="index.html">Startseite</a></li>
-                <li><a href="ueber-mich.html">Über mich</a></li>
-                <li><a href="die-kirsche.html">Die Kirsche</a></li>
-                <li><a href="diy.html">DIY</a></li>
-                <li><a href="kontakt.html">Kontakt</a></li>
-            </ul>
-        </nav>
+                <h1>Die<br>Kirsche</h1>
 
-        <!-- Knopf: wechselt später zwischen Hell und Dunkel (die Funktion kommt mit JavaScript -->
-        <button class="theme-toggle" type="button" aria-label="Zwischen hellem und dunklem Design wechseln">
-            <img src="img/startseite/button_520415.png" alt="">
-        </button>
+                <img src="img/kirsche.png" alt="Zwei glänzende rote Kirschen an einem Stiel">       <!-- Kirschenbild: Dateinamen im Ordner img/startseite prüfen und anpassen -->
 
-    </header>
+                <!-- Untertitel unter dem Bild -->
+                <p>Eine kleine Welt, rund um die Kirsche.<br>Wissen. Inspiration und kreative Ideen.</p>
+            </section>
 
+            <section class="willkommen">
+                <h2>Willkommen in der Welt der Kirsche!</h2>
+                <p><strong>Klein, rund und voller Überraschungen!</strong></p>
+                <p>Die Kirsche ist viel mehr als nur eine süsse Sommerfrucht. Hinter ihrer glänzend roten Schale verbergen sich spannende Geschichten, interessante Fakten und jede Menge kreative Möglichkeiten.</p></o>
+                <p>Auf dieser Webseite dreht sich alles um die kleine rote Frucht. Entdecke, woher die Kirsche stammt, wie sie wächst und was sie so besonders macht. Lass dich von spannenden Informationen, überraschendem Wissen und kreativen DIY-Ideen inspirieren.</p>
+                <p>Ob du etwas Neues lernen, selbst kreativ werden oder einfach in die Welt der Kirschen eintauchen möchtest – hier bist du genau richtig!</p>
+            </section>
 
-
-<main>                                                  <!-- MAIN: der Hauptinhalt der Seite, es gibt nur ein main pro Seite -->
-
-    <section class="hero">                              <!-- class="hero": Name, mit dem ich den Bereich im CSS anspreche -->
-
-        <!-- Blütenzweige: reine Dekoration, deshalb alt (Screenreader überspringen sie) -->
-        <img class="blueten blueten-links" src="img/blume_links.png" alt="">
-        <img class="blueten blueten-rechts" src="img/blume_rechts.png" alt="">
-
-        <h1>Die<br>Kirsche</h1>
-
-
-        <img src="img/kirsche.png" alt="Zwei glänzende rote Kirschen an einem Stiel">       <!-- Kirschenbild: Dateinamen im Ordner img/startseite prüfen und anpassen -->
-
-        <!-- Untertitel unter dem Bild -->
-        <p>Eine kleine Welt, rund um die Kirsche.<br>Wissen. Inspiration und kreative Ideen.</p>
-    </section>
-
-    <section class="willkommen">
-        <h2>Willkommen in der Welt der Kirsche!</h2>
-        <p><strong>Klein, rund und voller Überraschungen!</strong></p>
-        <p>Die Kirsche ist viel mehr als nur eine süsse Sommerfrucht. Hinter ihrer glänzend roten Schale verbergen sich spannende Geschichten, interessante Fakten und jede Menge kreative Möglichkeiten.</p></o>
-        <p>Auf dieser Webseite dreht sich alles um die kleine rote Frucht. Entdecke, woher die Kirsche stammt, wie sie wächst und was sie so besonders macht. Lass dich von spannenden Informationen, überraschendem Wissen und kreativen DIY-Ideen inspirieren.</p>
-        <p>Ob du etwas Neues lernen, selbst kreativ werden oder einfach in die Welt der Kirschen eintauchen möchtest – hier bist du genau richtig!</p>
-
-    </section>
-
-</main>
+        </main>
 
 
 
 
 
-<!-- FOOTER: Fussbereich der Seite, steht auf jeder  Seite gleich -->
-<footer>
-    <address>                                                               <!-- Spalte 1: Kontaktdaten -->
-        <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
-        <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link, auf dem Handy direkt anrufbar -->
-    </address>                                                              <!-- Ende der Kontaktdaten -->
-        <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse, p = Absatz -->
-    <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
-        <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
-        <a href="impressum.html">Impressum</a>                              <!-- Link zur Seite impressum.html -->
-    </div>                                                                  <!-- Ende der dritten Spalte -->
-</footer>                                                                   <!-- Ende des Fussbereichs -->
+        <!-- FOOTER: Fussbereich der Seite, steht auf jeder  Seite gleich -->
+        <footer>
+            <address>
+                 <a href="mailto:linda.rechsteiner@students.fhgr.ch">linda.rechsteiner@students.fhgr.ch</a><br>   <!-- E-Mail als Link, br = Zeilenumbruch -->
+                 <a href="tel:+41772615500">+41 77 261 55 00</a>                     <!-- Telefonnummer als Link, auf dem Handy direkt anrufbar -->
+            </address>
+
+            <p>Kirschenstrasse 12<br>1200 Kirsche</p>                               <!-- Spalte 2: Adresse, p = Absatz -->
+
+            <div>                                                                   <!-- Spalte 3: Schachtel für Copyright und Impressum -->
+                <p>© 2026 lindarechsteiner</p>                                      <!-- Copyright-Text -->
+                <a href="impressum.html">Impressum</a>                              <!-- Link zur Seite impressum.html -->
+            </div>                                                                  <!-- Ende der dritten Spalte -->
+        </footer>
 
 
-<script src="js/theme-toggle.js" defer></script>                            <!-- Verbindet mein JavaScript, defer = es lädt erst, wenn die Seite fertig ist -->
+        <script src="js/theme-toggle.js" defer></script>                            <!-- Verbindet mein JavaScript, defer = es lädt erst, wenn die Seite fertig ist -->
 
 
-</body>                                                 <!-- Ende des Körpers -->
-</html>                                                 <!-- Ende der Seite -->
+    </body>
+</html>
+
