@@ -236,30 +236,30 @@ footer div a {                                                  /* Nur der Impre
     gap: 60px;                                  /* Abstand zwischen Bild und Text */
     padding: 60px;                              /* Abstand innen: 60px rundherum */
     min-height: 90vh;                           /* Mindesthöhe vom Browserfenster, vh für viewport height. */
-}                                               /* Ende .ueber-mich */
+}
 
 .portrait {                                     /* Das Portraitbild (class="portrait" im HTML) */
     width: 400px;                               /* Breite des Bildes */
     height: auto;                               /* Die Höhe passt sich an, damit das Bild nicht verzerrt wird */
     border-radius: 40px;                        /* Rundet die Ecken ab, wie im Figma */
-}                                               /* Ende .portrait */
+}
 
 .ueber-mich-text {                              /* Die Schachtel mit Titel, Text und Link */
     max-width: 550px;                           /* Der Text wird höchstens 550px breit, damit die Zeilen nicht zu lang werden */
-}                                               /* Ende .ueber-mich-text */
+}
 
 .ueber-mich-text h1 {                           /* Nur der Titel in der Über-mich-Text-Schachtel */
     font-size: 48px;                            /* Titelgrösse 3rem */
     text-transform: uppercase;                  /* Zeigt den Text in Grossbuchstaben an, wie im Figma */
     line-height: 1.1;                           /* Zeilenabstand enger */
     margin-bottom: 30px;                        /* Abstand zwischen Titel und erstem Absatz */
-}                                               /* Ende .ueber-mich-text h1 */
+}
 
 .ueber-mich-text p {                            /* Nur die Absätze in der Text-Schachtel, nicht der Titel oder der Link */
     text-align: justify;                        /* Blocksatz: jede Zeile reicht von links bis rechts */
     hyphens: auto;                              /* Der Browser trennt lange Wörter am Zeilenende, das vermeidet grosse Lücken */
     margin-bottom: 20px;                        /* Abstand nach jedem Absatz, damit sie nicht zusammenkleben */
-}                                               /* Ende .ueber-mich-text p */
+}
 
 
 
@@ -305,7 +305,7 @@ footer div a {                                                  /* Nur der Impre
 
 /*03:Titel und Texte der Phasen*/
 .phase h2 {                                     /* Der Titel jeder Phase */
-    font-size: 29px;                          /* Grösse des Titels */
+    font-size: 29px;                            /* Grösse des Titels */
     line-height: 1.1;                           /* Zeilenabstand eng */
     margin-bottom: 15px;                        /* Abstand zur Beschreibung darunter */
 }
@@ -372,7 +372,7 @@ footer div a {                                                  /* Nur der Impre
     max-width: 300px;                           /* Der Text wird höchstens 300px breit */
     padding-left: 40px;                         /* Abstand zwischen der Linie und dem Text */
     border-left: 2px solid var(--text-color);   /* Senkrechte Linie links vom Text, in der Schriftfarbe */
-    font-size: 19px;                          /* Etwas kleinere Schrift */
+    font-size: 19px;                            /* Etwas kleinere Schrift */
 }
 
 
@@ -392,7 +392,7 @@ footer div a {                                                  /* Nur der Impre
     color: var(--card-text);                    /* Schriftfarbe aus der Variable */
     border-radius: 25px;                        /* Rundet die Ecken ab, wie im Figma */
     overflow: hidden;                           /* Das Bild oben folgt den runden Ecken, nichts ragt heraus */
-}                                               /* Ende .karte */
+}
 
 .karte img {                                    /* Das Bild oben in jeder Karte */
     width: 100%;                                /* Das Bild füllt die ganze Breite der Karte */
@@ -418,13 +418,13 @@ footer div a {                                                  /* Nur der Impre
 }
 
 .karte h2 {                                     /* Der Titel jeder Karte */
-    font-size: 19px;                          /* Schriftgrösse des Titels */
+    font-size: 19px;                            /* Schriftgrösse des Titels */
     text-transform: uppercase;                  /* Zeigt den Text in Grossbuchstaben an, wie im Figma */
     margin-bottom: 12px;                        /* Abstand zum Text darunter */
 }
 
 .karte p {                                      /* Der Text jeder Karte */
-    font-size: 19px;                          /* Etwas kleinere Schrift */
+    font-size: 19px;                            /* Etwas kleinere Schrift */
     line-height: 1.4;                           /* Zeilenabstand, damit der Text gut lesbar ist */
     margin-bottom: 20px;                        /* Abstand zum Button darunter */
 }
@@ -459,28 +459,54 @@ footer div a {                                                  /* Nur der Impre
     gap: 40px;                                  /* Mindestabstand zwischen Text und Bild */
     padding: 60px;                              /* Abstand innen: 60px rundherum */
     min-height: 90vh;                           /* Mindesthöhe: 90% der Fensterhöhe, damit der Footer nach unten rutscht */
-}                                               /* Ende .kontakt */
+}
 
 .kontakt-text {                                 /* Die linke Schachtel mit Titel, Text, Formular und Kontaktzeilen */
     width: 40%;                                 /* Nimmt 40% der Breite ein, der Rest gehört dem Bild */
-}                                               /* Ende .kontakt-text */
+}
 
 .kontakt-text h1 {                              /* Der Titel «Kontakt aufnehmen» */
     font-size: 48px;                            /* Einheitliche Titelgrösse */
     text-transform: uppercase;                  /* Zeigt den Text in Grossbuchstaben an */
     line-height: 1.1;                           /* Zeilenabstand enger */
     margin-bottom: 40px;                        /* Abstand zum Text darunter */
-}                                               /* Ende .kontakt-text h1 */
+}
 
 .kontakt-text > p {                             /* Nur der Text direkt unter dem Titel, nicht die Absätze anderswo */
     padding-left: 30px;                         /* Abstand zwischen der Linie und dem Text */
     border-left: 2px solid var(--text-color);   /* Senkrechte Linie links vom Text, wie im Figma */
     margin-bottom: 40px;                        /* Abstand zum Formular darunter */
     line-height: 1.5;                           /* Zeilenabstand, damit der Text gut lesbar ist */
-}                                               /* Ende .kontakt-text > p */
+}
 
 .kontakt-bild {                                 /* Das Kirschenbild rechts (class="kontakt-bild" im HTML) */
     width: 50%;                                 /* Das Bild nimmt die Hälfte der Breite ein */
     max-width: 650px;                           /* Nie grösser als 650px */
     height: auto;                               /* Höhe passt sich an, das Bild wird nicht verzerrt */
-}                                               /* Ende .kontakt-bild */
+}
+
+/* Formular auf der Kontaktseite */
+.kontakt-text label {                           /* Die Beschriftungen (Name, E-Mail, Nachricht) */
+    display: block;                             /* Jede Beschriftung steht auf einer eigenen Zeile, über dem Feld */
+    margin-top: 20px;                           /* Abstand nach oben */
+}
+
+.kontakt-text input,
+.kontakt-text textarea {                        /* Die Eingabefelder (Komma = «und») */
+    display: block;                             /* Jedes Feld steht auf einer eigenen Zeile */
+    width: 100%;                                /* Das Feld füllt die ganze Breite der Spalte */
+    padding: 10px;                              /* Abstand zwischen Rand und Text im Feld */
+    background-color: transparent;              /* Entfernt das Weiss: der dunkelrote Grund scheint durch */
+    border: 1px solid var(--text-color);        /* Dünner Rahmen in Hellrosa */
+    border-radius: 15px;                        /* Abgerundete Ecken */
+    color: var(--text-color);                   /* Hellrosa Schrift beim Tippen */
+    font-family: inherit;                       /* Gleiche Schrift wie die Seite */
+    font-size: inherit;                         /* Gleiche Schriftgrösse wie die Seite */
+}
+
+.kontakt-text .button {                         /* Der Button im Formular */
+    margin-top: 30px;                           /* Abstand zum letzten Feld */
+    background-color: var(--text-color);        /* Hellrosa gefüllt, wie im Figma */
+    font-family: inherit;                       /* Gleiche Schrift wie die Seite */
+    cursor: pointer;                            /* Der Mauszeiger wird zur Hand */
+}
