@@ -24,8 +24,16 @@
     --header-text: #520415;                                     /* Im Dark-Mode ist die Header Schriftfarbe hellrosa*/
     --footer-background: #E8B8C0;                               /* Im Dark-Mode ist der Footer rosa */
     --footer-text: #520415;                                     /* Im Dark-Mode ist die Schrift im Footer dunkelrot */
-}                                                               /* Ende Dark-Mode */
+}
 
+[data-theme="light"] {                                          /* Gilt nur, wenn im html-Tag data-theme="light" steht */
+    --backround-color: #E8B8C0;                                 /* Im Light-Mode ist der Hintergrund hellrosa */
+    --text-color: #520415;                                      /* Im Light-Mode ist die Schrift dunkelrot */
+    --header-background: #520415;                               /* Im Light-Mode ist der Header dunkelrot */
+    --header-text: #E8B8C0;                                     /* Im Light-Mode ist die Header-Schrift hellrosa */
+    --footer-background: #520415;                               /* Im Light-Mode ist der Footer dunkelrot */
+    --footer-text: #E8B8C0;                                     /* Im Light-Mode ist die Schrift im Footer hellrosa */
+}
 
 
 /* Allgemeine Styles */
